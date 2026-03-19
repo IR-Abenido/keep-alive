@@ -1,7 +1,6 @@
 # keep-alive
 
-A simple cli command to keep projects hosted in render free tier up and running
-by periodically fetching/pinging them.
+A simple script to keep projects from freezing on web hosting sites that will freeze inactive websites by periodically fetching/pinging them.
 
 ## Prerequisites
     - Node.js 18
