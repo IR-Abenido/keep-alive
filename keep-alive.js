@@ -9,10 +9,14 @@ async function keepAlive() {
     await Promise.all(
         urls.map(async (url) => {
             console.log(`Pinging ${url}...`);
+            const startDate = new Date();
             try {
                 const response = await fetch(url);
+                const endDate = new Date();
+                const duration = (endDate - startDate) / 1000;
+
                 if (response.ok) {
-                    console.log(`Successfully pinged ${url}`);
+                    console.log(`Successfully pinged ${url} in ${duration.toFixed(2)} seconds`);
                 } else {
                     console.error(`Failed to ping ${url}: ${response.statusText || response.status}`);
                 }
